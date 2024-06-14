@@ -38,3 +38,6 @@ As Data Scientists, there is very little that is black and white. We do our work
 
 ### [The Edge You Need at Your Next Interview](https://www.conordewey.com/blog/the-edge-you-need-at-your-next-interview/) 
 This post is designed to help you achieve an edge in data science interviews by laying out a multi-step system to product knowledge and ideation that I’ve used with a lot of success.
+
+### [Data Science Career Roadmaps](https://www.scaler.com/blog/category/data-science-business-analytics/) 
+Unlock your data potential: A step-by-step guide in our Data Science Career Roadmap blog.
