@@ -61,6 +61,8 @@ I wrote a Medium post on the experience as well. You can find the post and more 
 
 
 ### Algorithmic Coding & Python
+* DoorDash’s guide to solving coding problems and explaining your approach
+    * https://careersatdoordash.com/blog/technical-interview-preparation/
 * Time complexity in Python
     * https://wiki.python.org/moin/TimeComplexity
 * Leetcode
