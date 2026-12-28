@@ -61,6 +61,8 @@ I wrote a Medium post on the experience as well. You can find the post and more 
 
 
 ### Algorithmic Coding & Python
+* DoorDash’s guide to solving coding problems and explaining your approach
+    * https://careersatdoordash.com/blog/technical-interview-preparation/
 * Time complexity in Python
     * https://wiki.python.org/moin/TimeComplexity
 * Leetcode
@@ -174,7 +176,7 @@ I wrote a Medium post on the experience as well. You can find the post and more 
     * https://www.tutorialspoint.com/ab_testing/ab_testing_interview_questions.htm
 * Udacity A/B Testing Course
     * https://www.udacity.com/course/ab-testing--ud257
-* Summery of Udacity A/B Testing Course
+* Summary of Udacity A/B Testing Course
     * https://towardsdatascience.com/a-summary-of-udacity-a-b-testing-course-9ecc32dedbb1
 * Hubspot Frequently Asked Questions about A/B Testing
     * https://blog.hubspot.com/blog/tabid/6307/bid/33466/answers-to-the-19-most-frequently-asked-questions-about-a-b-testing.aspx
